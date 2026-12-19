@@ -1,23 +1,36 @@
-# Gerenciador de Tarefas | Projeto Colaborativo
+# Taskflow | Gerenciador de Tarefas
 
 ## Sobre o projeto
 
-Este repositório é dedicado ao desenvolvimento colaborativo de um **Gerenciador de Tarefas**, criado em equipe com o objetivo de colocar em prática conhecimentos de programação, organização e trabalho em grupo.
+O **Taskflow** é um gerenciador de tarefas desenvolvido de forma colaborativa, com o objetivo de facilitar a organização das atividades do dia a dia.
 
-O projeto busca proporcionar uma experiência de desenvolvimento colaborativo, utilizando o Git e o GitHub para compartilhar código e acompanhar a evolução do trabalho.
+A aplicação apresenta uma interface moderna e intuitiva para acompanhar tarefas, prioridades, prazos e progresso.
+
+## Funcionalidades
+
+- Cadastro de novas tarefas
+- Visualização de tarefas pendentes e concluídas
+- Pesquisa de tarefas
+- Filtragem por prioridade
+- Exibição de descrições e prazos
+- Acompanhamento do progresso das atividades
+
+## Interface do projeto
+
+O Taskflow possui um painel com menu lateral, listagem de tarefas, campo de busca, filtros e indicador de progresso.
 
 ## Objetivos
 
-- Desenvolver um gerenciador de tarefas em equipe.
-- Praticar o versionamento de código com Git e GitHub.
-- Incentivar a colaboração entre os integrantes.
-- Organizar o desenvolvimento e documentar as etapas do projeto.
+- Praticar o desenvolvimento de aplicações web
+- Trabalhar em equipe
+- Utilizar Git e GitHub para versionamento
+- Desenvolver uma interface organizada e funcional
 
 ## Tecnologias utilizadas
 
-As tecnologias utilizadas serão documentadas conforme o desenvolvimento do projeto.
+As tecnologias e dependências serão documentadas conforme a implementação do projeto.
 
-## Como acessar o projeto
+## Como obter o projeto
 
 Clone o repositório:
 
@@ -33,21 +46,12 @@ cd projeto-colaborativo
 
 ## Desenvolvimento colaborativo
 
-Os integrantes podem contribuir com melhorias, correções e novas funcionalidades.
+As contribuições podem ser realizadas por meio de branches e Pull Requests.
 
-1. Crie uma branch para sua alteração.
-2. Desenvolva e teste suas modificações.
-3. Registre suas alterações com um commit.
-4. Abra um Pull Request para revisão.
+## Status
 
-## Status do projeto
-
-Em desenvolvimento.
-
-## Licença
-
-Este projeto está disponível sob a licença MIT.
+Projeto em desenvolvimento.
 
 ---
 
-Desenvolvido de forma colaborativa, com foco em aprendizado e trabalho em equipe.
+Desenvolvido em equipe para aprendizado e prática de desenvolvimento web.
