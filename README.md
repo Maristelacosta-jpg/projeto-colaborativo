@@ -63,6 +63,8 @@ projeto-colaborativo/
     └── taskflow.png
 ```
 
+*Observação: a pasta `assets` e a imagem `taskflow.png` devem ser adicionadas ao repositório.*
+
 ## Desenvolvimento colaborativo
 
 Este projeto foi desenvolvido com o objetivo de praticar:
