@@ -1,57 +1,86 @@
 # Taskflow | Gerenciador de Tarefas
 
+Gerenciador de tarefas colaborativo desenvolvido como uma aplicação web responsiva, com foco em organização, produtividade e facilidade de uso.
+
 ## Sobre o projeto
 
-O **Taskflow** é um gerenciador de tarefas desenvolvido de forma colaborativa, com o objetivo de facilitar a organização das atividades do dia a dia.
+O **Taskflow** é uma aplicação web desenvolvida em equipe para facilitar o gerenciamento de tarefas do dia a dia.
 
-A aplicação apresenta uma interface moderna e intuitiva para acompanhar tarefas, prioridades, prazos e progresso.
+Com uma interface moderna e intuitiva, permite organizar atividades, acompanhar prazos, definir prioridades e visualizar o progresso das tarefas.
 
 ## Funcionalidades
 
-- Cadastro de novas tarefas
-- Visualização de tarefas pendentes e concluídas
-- Pesquisa de tarefas
-- Filtragem por prioridade
-- Exibição de descrições e prazos
-- Acompanhamento do progresso das atividades
-
-## Interface do projeto
-
-O Taskflow possui um painel com menu lateral, listagem de tarefas, campo de busca, filtros e indicador de progresso.
-
-## Objetivos
-
-- Praticar o desenvolvimento de aplicações web
-- Trabalhar em equipe
-- Utilizar Git e GitHub para versionamento
-- Desenvolver uma interface organizada e funcional
+- Adicionar novas tarefas
+- Visualizar tarefas pendentes e concluídas
+- Marcar tarefas como concluídas
+- Pesquisar tarefas pelo nome
+- Filtrar tarefas por prioridade
+- Visualizar descrições e prazos
+- Acompanhar o progresso das atividades
 
 ## Tecnologias utilizadas
 
-As tecnologias e dependências serão documentadas conforme a implementação do projeto.
+- **HTML5:** estrutura da aplicação
+- **CSS3:** estilização e layout responsivo
+- **JavaScript:** funcionalidades e interatividade
+- **Git e GitHub:** versionamento e colaboração
 
-## Como obter o projeto
+## Interface do projeto
 
-Clone o repositório:
+*Um link potencialmente inseguro foi removido*
+
+A interface apresenta um menu lateral, uma lista de tarefas, filtros de prioridade, campo de pesquisa e indicador de progresso.
+
+## Como executar o projeto
+
+**1. Clone o repositório:**
 
 ```bash
 git clone https://github.com/Maristelacosta-jpg/projeto-colaborativo.git
 ```
 
-Acesse a pasta:
+**2. Acesse a pasta do projeto:**
 
 ```bash
 cd projeto-colaborativo
 ```
 
+**3. Execute a aplicação:**
+
+Abra o arquivo `index.html` no navegador.
+
+## Estrutura do projeto
+
+```text
+projeto-colaborativo/
+├── index.html
+├── styles.css
+├── app.js
+├── README.md
+├── LICENSE
+├── .gitignore
+└── assets/
+    └── taskflow.png
+```
+
 ## Desenvolvimento colaborativo
 
-As contribuições podem ser realizadas por meio de branches e Pull Requests.
+Este projeto foi desenvolvido com o objetivo de praticar:
 
-## Status
+- Desenvolvimento web
+- Organização de tarefas
+- Trabalho em equipe
+- Versionamento de código com Git
+- Colaboração por meio do GitHub
 
-Projeto em desenvolvimento.
+## Status do projeto
+
+Em desenvolvimento, com possibilidades de melhorias e novas funcionalidades.
+
+## Licença
+
+Este projeto está licenciado sob a licença MIT. Consulte o arquivo `LICENSE` para mais informações.
 
 ---
 
-Desenvolvido em equipe para aprendizado e prática de desenvolvimento web.
+Desenvolvido com dedicação e colaboração pela equipe Taskflow.
